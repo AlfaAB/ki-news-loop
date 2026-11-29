@@ -1,7 +1,16 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-22T07:26:59.669Z",
+  "generated_at": "2026-11-29T07:23:34.198Z",
   "weeks": [
+    {
+      "iso_week": "2026-W48",
+      "year": 2026,
+      "week": 48,
+      "sent_date": "2026-11-29",
+      "lead": "Claude Artifacts lassen sich als echte Desktop-App installieren",
+      "item_count": 3,
+      "quick_hit_count": 3
+    },
     {
       "iso_week": "2026-W47",
       "year": 2026,

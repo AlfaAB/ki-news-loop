@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "iso_week": "2026-W48",
+  "year": 2026,
+  "week": 48,
+  "sent_date": "2026-11-29",
+  "lead": "Claude Artifacts lassen sich als echte Desktop-App installieren",
+  "items": [
+    {
+      "id": "claude-artifacts-install-as-app",
+      "category": "tools",
+      "title": "Claude Artifacts lassen sich als echte Desktop-App installieren",
+      "summary": "Seit dem 24. November können Claude-Artifacts als eigenständige Desktop-App auf Mac oder Windows installiert werden, mit eigenem Icon, eigenem Fenster, Benachrichtigungen und einem Eintrag in Menüleiste bzw. Tray. Die App hat Zugriff auf Claude selbst und auf die eigenen Connectors, und sie aktualisiert sich automatisch, sobald das zugrundeliegende Artifact bearbeitet wird. Es gibt drei Berechtigungsstufen: Default (nur was auch im Browser möglich wäre), App-Permissions (Always-on-top, globale Shortcuts, Benachrichtigungen) und Full Computer Access (Programme ausführen, Dateien lesen, ändern, löschen), wobei die letzte Stufe nur für selbst gebaute oder organisationsinterne Apps vorgesehen ist. Das Feature ist in der Beta und wird auf allen Plänen ausgerollt. Claude Docs, Slides und Sheets lassen sich nicht installieren.",
+      "relevance": {
+        "studium": "Man kann sich mit einem einzigen Prompt kleine Studien-Werkzeuge bauen, etwa einen Lern-Timer, einen Abgabe-Tracker oder einen Formelrechner, und sie dauerhaft wie eine normale App behalten statt sie jedes Mal im Browser neu zu öffnen.",
+        "alltag": "Die Hürde, sich eigene kleine Software zu bauen, sinkt praktisch auf null: Haushaltsbuch, Trainingslog oder Dashboard liegen danach als Icon im Dock oder in der Taskleiste."
+      },
+      "source": {
+        "url": "https://claude.com/resources/articles/install-as-app",
+        "name": "Claude"
+      },
+      "tags": [
+        "claude",
+        "artifacts",
+        "desktop"
+      ]
+    },
+    {
+      "id": "gemini-notebook-flashcards-study-update",
+      "category": "studium",
+      "title": "Gemini Notebook: Flashcards mit Bildern, Prüfungs-Stoppuhr und Lernerinnerungen",
+      "summary": "Google hat drei Lern-Updates für die Flashcards in Gemini Notebook ausgerollt. Die Karten ziehen jetzt automatisch passende Bilder aus den hochgeladenen Quellen, sodass Grafiken und Schemata direkt auf der Karte landen. Eine eingebaute Stoppuhr simuliert Prüfungsbedingungen beim Durchgehen eines Decks. Zusätzlich kann die Mobile-App geplante Erinnerungen schicken, um ältere Decks wieder aufzugreifen. Verfügbar ist das für alle Workspace-Kunden, für Workspace Individual und für private Google-Konten.",
+      "relevance": {
+        "studium": "Aus den eigenen Vorlesungsunterlagen entstehen Karteikarten inklusive Abbildungen, und mit Timer plus Wiederholungserinnerungen deckt das genau den Ablauf ab, für den man sonst Anki zusätzlich pflegen müsste.",
+        "alltag": "Außerhalb des Lernens eher nischig, nützlich höchstens für Sprachen oder Führerschein- und Zertifikatsvorbereitung."
+      },
+      "source": {
+        "url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html",
+        "name": "Google Workspace Updates"
+      },
+      "tags": [
+        "gemini",
+        "notebook",
+        "flashcards",
+        "lernen"
+      ]
+    },
+    {
+      "id": "chatgpt-chat-work-merge-shared-limits",
+      "category": "tools",
+      "title": "ChatGPT führt Chat und Work zusammen, mit einem gemeinsamen Nutzungslimit",
+      "summary": "OpenAI verschmilzt die bisher getrennten Chat- und Work-Tabs in ChatGPT zu einer einzigen Oberfläche mit nur noch einem gemeinsamen Nutzungszähler. Unterhaltungen mit dem Instant-Modell bleiben unbegrenzt und zählen nicht auf das Kontingent. Der Rollout startete bei einer kleinen Gruppe von Pro-Abonnenten, die geteilten Limits sollen laut Support-Seite im Dezember breiter ausgerollt werden. OpenAI räumt dabei ein, dass ein kleiner Teil der intensivsten Nutzer seine Limits früher erreichen wird.",
+      "relevance": {
+        "studium": "Wer in der Hausarbeits- oder Prüfungsphase viel mit den starken Modellen arbeitet, sollte wissen, dass das Kontingent ab Dezember schneller leer ist, und einfache Fragen bewusst auf das unbegrenzte Instant-Modell schieben.",
+        "alltag": "Betrifft direkt jede zahlende ChatGPT-Nutzung: eine Oberfläche weniger zum Umschalten, aber auch ein Topf, aus dem alles gleichzeitig gezogen wird."
+      },
+      "source": {
+        "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+        "name": "TechCrunch"
+      },
+      "tags": [
+        "chatgpt",
+        "openai",
+        "limits"
+      ]
+    }
+  ],
+  "quick_hits": [
+    {
+      "id": "snibl-text-highlights-lokal",
+      "title": "snibl",
+      "summary": "Speichert markierten Text aus jeder App samt Quelle und Kontext in eine lokale Bibliothek, die man durchsuchen oder per KI befragen kann, praktisch zum Sammeln von Zitaten und Notizen.",
+      "source": {
+        "url": "https://www.producthunt.com/products/snibl",
+        "name": "Product Hunt"
+      },
+      "tags": [
+        "notizen",
+        "zitate",
+        "lokal"
+      ]
+    },
+    {
+      "id": "google-deep-research-skill",
+      "title": "Google deep-research Skill",
+      "summary": "Eine kostenlose SKILL.md unter Apache 2.0, die einen Coding-Agenten als Lead Researcher mit mehreren Subagenten arbeiten lässt und am Ende einen quellengestützten Report mit Inline-Zitaten und offenen Punkten schreibt.",
+      "source": {
+        "url": "https://github.com/google-gemini/demolab/blob/main/skills/deep-research/SKILL.md",
+        "name": "GitHub"
+      },
+      "tags": [
+        "recherche",
+        "skills",
+        "open-source"
+      ]
+    },
+    {
+      "id": "snag-by-parallel-deal-tracker",
+      "title": "Snag by Parallel",
+      "summary": "Agentischer Deal-Tracker, der Produkte aus Suche, eigener Eingabe oder einem Import aus ChatGPT beobachtet und die Preise live aus Shop-Listings abfragt.",
+      "source": {
+        "url": "https://www.snagbyparallel.com/",
+        "name": "Snag by Parallel"
+      },
+      "tags": [
+        "shopping",
+        "preise",
+        "agent"
+      ]
+    }
+  ]
+}

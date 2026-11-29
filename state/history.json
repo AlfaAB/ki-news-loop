@@ -472,6 +472,44 @@
           "source_url": "https://petapixel.com/2026/11/19/canva-now-lets-users-turn-off-generative-ai-features/"
         }
       ]
+    },
+    {
+      "iso_week": "2026-W48",
+      "sent_date": "2026-11-29",
+      "items": [
+        {
+          "title": "Claude Artifacts lassen sich als echte Desktop-App installieren",
+          "short_id": "claude-artifacts-install-as-app",
+          "source_url": "https://claude.com/resources/articles/install-as-app"
+        },
+        {
+          "title": "Gemini Notebook: Flashcards mit Bildern, Prüfungs-Stoppuhr und Lernerinnerungen",
+          "short_id": "gemini-notebook-flashcards-study-update",
+          "source_url": "https://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html"
+        },
+        {
+          "title": "ChatGPT führt Chat und Work zusammen, mit einem gemeinsamen Nutzungslimit",
+          "short_id": "chatgpt-chat-work-merge-shared-limits",
+          "source_url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
+        }
+      ],
+      "quick_hits": [
+        {
+          "title": "snibl",
+          "short_id": "snibl-text-highlights-lokal",
+          "source_url": "https://www.producthunt.com/products/snibl"
+        },
+        {
+          "title": "Google deep-research Skill",
+          "short_id": "google-deep-research-skill",
+          "source_url": "https://github.com/google-gemini/demolab/blob/main/skills/deep-research/SKILL.md"
+        },
+        {
+          "title": "Snag by Parallel",
+          "short_id": "snag-by-parallel-deal-tracker",
+          "source_url": "https://www.snagbyparallel.com/"
+        }
+      ]
     }
   ]
 }
